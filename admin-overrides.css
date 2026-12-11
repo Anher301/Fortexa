@@ -1,0 +1,11 @@
+.status-chip.acknowledged{color:#a7bcff;background:#222a42}
+.client-card-actions{display:flex;align-items:center;justify-content:space-between;margin-top:10px;padding-top:8px;border-top:1px solid #29273b}
+.access-notice{display:flex;gap:8px;align-items:flex-start;border:1px solid #353048;border-radius:6px;background:#171527;padding:9px 11px;margin-bottom:11px;color:#b997ef}
+.access-notice p{margin:0;font-size:7px;line-height:1.5;color:#9690a8}
+.access-notice strong{color:#dcd5e9}
+.access-notice.modal-demo-note{margin:12px 0 0}
+.access-footnote{margin-top:9px;color:#7f7990;font-size:7px;line-height:1.5}
+.access-footnote strong{color:#b6a1dc}
+.empty-cell{text-align:center;color:#77728a;padding:20px;font-size:8px}
+.assign-button{margin-top:7px;height:27px}
+@media(max-width:520px){.client-card-actions{gap:5px}.client-card-actions .button-secondary{font-size:6px;padding:0 6px}.access-notice{padding:8px}.empty-cell{font-size:7px}}

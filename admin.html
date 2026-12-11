@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080713">
+  <meta name="description" content="Fortexa platform administration for customer access and security alert triage.">
+  <title>Fortexa Ops — Admin dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+  <link rel="stylesheet" href="admin-overrides.css">
+</head>
+<body>
+  <div class="ops-shell">
+    <aside class="ops-sidebar" id="opsSidebar">
+      <a class="ops-brand" href="index.html"><span class="ops-brand-mark">F</span><span class="ops-brand-text">fortexa<span>.</span><small>PLATFORM OPERATIONS</small></span></a>
+      <div class="ops-mode"><span class="mode-dot"></span><span><strong>Operator workspace</strong><small>Fortexa internal</small></span><span class="mode-caret">⌄</span></div>
+      <div class="ops-nav-label">OPERATIONS</div>
+      <nav class="ops-nav" aria-label="Admin navigation">
+        <button class="ops-nav-item active" data-view="overview"><span>▦</span>Platform overview</button>
+        <button class="ops-nav-item" data-view="alerts"><span>⌁</span>Alert queue <i id="navAlertCount">6</i></button>
+        <button class="ops-nav-item" data-view="clients"><span>♧</span>Client accounts</button>
+        <button class="ops-nav-item" data-view="access"><span>♙</span>Access management</button>
+        <button class="ops-nav-item" data-view="audit"><span>▤</span>Activity log</button>
+      </nav>
+      <div class="ops-side-bottom"><div class="coverage-box"><span class="coverage-icon">◷</span><div><strong>Coverage status</strong><small>24/7 monitoring active</small></div><span class="coverage-live"></span></div><div class="ops-profile"><span class="ops-avatar">JM</span><span><strong>Jordan Miller</strong><small>Platform administrator</small></span><button aria-label="More profile options">···</button></div></div>
+    </aside>
+    <main class="ops-main">
+      <header class="ops-topbar"><button id="opsMenuToggle" class="ops-menu" aria-label="Open navigation">☰</button><div class="ops-crumb">Fortexa <span>/</span> <strong id="viewCrumb">Platform overview</strong></div><div class="ops-top-actions"><div class="env-pill"><i></i> DEMO ENVIRONMENT</div><button class="ops-top-link" data-nav-view="audit">Activity log</button><button class="ops-notifications" id="opsNotifications" aria-label="Notifications">♧<b></b></button><span class="ops-avatar top-avatar">JM</span></div></header>
+      <div class="ops-page" id="opsPage"></div>
+      <footer class="ops-footer"><span><strong>Fortexa Ops</strong> · Admin prototype</span><span>Sample tenant data · No customer systems are connected</span></footer>
+    </main>
+  </div>
+
+  <div class="drawer-scrim" id="drawerScrim" hidden></div>
+  <aside class="detail-drawer" id="detailDrawer" aria-labelledby="detailTitle" aria-modal="true" role="dialog" hidden></aside>
+  <div class="modal-scrim" id="modalScrim" hidden><section class="ops-modal" id="opsModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"></section></div>
+  <div class="ops-toast" id="opsToast" role="status" aria-live="polite"><span>✓</span><b id="opsToastText">Saved</b></div>
+  <script src="admin.js"></script>
+</body>
+</html>
